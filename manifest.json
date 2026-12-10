@@ -1,0 +1,804 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-10T19:57:55Z",
+  "catalog_version": "2026.12.10",
+  "min_binary_version": "1.0.0",
+  "shards": {
+    "aws-api-gateway": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-api-gateway.db.zst",
+      "baseline_sha256": "4c9beb373d2b3ccd599d505c2704744bf2eb352b3c7c8e5ba69805cef6c71944",
+      "baseline_size": 8899,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-api-gateway-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "feaffe08dff0d784aad297160208e9569b545f857ac2d7e4e561a4a1ddbf32e9",
+          "size": 372
+        }
+      ],
+      "row_count": 68,
+      "last_updated": "2026.12.09"
+    },
+    "aws-aurora": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-aurora.db.zst",
+      "baseline_sha256": "e2e1d1223fd604546bd4fef9297fd1eeb607baa894dc27ba2cab90614d960694",
+      "baseline_size": 673164,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-aurora-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "1b6c51e1291e3b7d7e9bfc1f5114ae235d10580121f25ba031855469dff6b47a",
+          "size": 394
+        }
+      ],
+      "row_count": 11878,
+      "last_updated": "2026.12.09"
+    },
+    "aws-cloudfront": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-cloudfront.db.zst",
+      "baseline_sha256": "375d4bd0b2141408af900d8eb19cdda1378711ad84f50a11fbab7f94aaf36436",
+      "baseline_size": 2621,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-cloudfront-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "f8322a62cd62956d90d31001194f242e08cf74cd904b9d987ed7f3ee71aa5583",
+          "size": 369
+        }
+      ],
+      "row_count": 9,
+      "last_updated": "2026.12.09"
+    },
+    "aws-dynamodb": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-dynamodb.db.zst",
+      "baseline_sha256": "7cb0ee60a9c4105cbaa5104ebae954feed82f5a2c69d9121d6bb0648128ca007",
+      "baseline_size": 11113,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-dynamodb-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "776500ae661bdd8c9415cfea62290140452527f39937a2f145b08acd6639bbeb",
+          "size": 367
+        }
+      ],
+      "row_count": 68,
+      "last_updated": "2026.12.09"
+    },
+    "aws-ebs": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-ebs.db.zst",
+      "baseline_sha256": "855bd5ca072c06fe2559f02a34231ac56458d96c88185ed299797d74cf08d457",
+      "baseline_size": 15961,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-ebs-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "6377069e5e2c3fb8cbb369f29f9ed0018886997b6daa1686880702f32fd6ea30",
+          "size": 361
+        }
+      ],
+      "row_count": 232,
+      "last_updated": "2026.12.09"
+    },
+    "aws-ec2": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-ec2.db.zst",
+      "baseline_sha256": "373690f40e0196aab6640a910c69a2266c20ddb697e7389bc55a181eccd19958",
+      "baseline_size": 9785915,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-ec2-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "99a12440e67ae156b2dca12cce61ef53441c36a5a3881e79a1486c57631ca08f",
+          "size": 3727
+        }
+      ],
+      "row_count": 143670,
+      "last_updated": "2026.12.09"
+    },
+    "aws-eks": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-eks.db.zst",
+      "baseline_sha256": "ad8292c3a70d4b02b5f8c8fe17bdfc2c86a9eb923c0da902928d08048a0a3a90",
+      "baseline_size": 9807,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-eks-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "e0a82bf4c094d0e574c49c724fb109ea8409bd689f68d0d11e60ec2ecc3c7a9a",
+          "size": 406
+        }
+      ],
+      "row_count": 102,
+      "last_updated": "2026.12.09"
+    },
+    "aws-elasticache": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-elasticache.db.zst",
+      "baseline_sha256": "cd9e3fbffc103f7b6716afe0c7228a0e299f00dee88ad5a689efc5d2527ba545",
+      "baseline_size": 450813,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-elasticache-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "502e422a5aedb4d6f04f4e6dc326cc238c58a01059502e37ee90e2dd9b6e6d6a",
+          "size": 385
+        }
+      ],
+      "row_count": 8056,
+      "last_updated": "2026.12.09"
+    },
+    "aws-lambda": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-lambda.db.zst",
+      "baseline_sha256": "a3cd1c3907e70d828755ad1bd5c44c844a45f1c1f610f0cb22e5824946715b53",
+      "baseline_size": 8306,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-lambda-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "e1a9a8ca0534da195f957362f0787887e958c8fe1952f7ea50270669ea927a8d",
+          "size": 369
+        }
+      ],
+      "row_count": 68,
+      "last_updated": "2026.12.09"
+    },
+    "aws-opensearch": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-opensearch.db.zst",
+      "baseline_sha256": "1280d782d1169682fb3d1a5b4d98a367e6f2093ffe49b5ef235c498444cd0e25",
+      "baseline_size": 613406,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-opensearch-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "1569363b8926580ac32c5dafad141c3b99a7200c716cb505ebd433aa2120edd2",
+          "size": 397
+        }
+      ],
+      "row_count": 11556,
+      "last_updated": "2026.12.09"
+    },
+    "aws-rds": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-rds.db.zst",
+      "baseline_sha256": "1c1f34186b434eea547d6e9d49b542ca97d6b0e502a312cdbd6e232e07bd338b",
+      "baseline_size": 7640615,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-rds-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "6e94382fa00f590b5e2a5431e89dd912fa0fe89ffb3b66f0107def05d94d2154",
+          "size": 18144
+        }
+      ],
+      "row_count": 120804,
+      "last_updated": "2026.12.09"
+    },
+    "aws-route53": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-route53.db.zst",
+      "baseline_sha256": "a5ca4def980a6a840654b65044031a45676c2dc619d64f45cd568ff9eec4bd45",
+      "baseline_size": 2016,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-route53-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "efaea04aa858d43999ce112cbe465dbeabdcc015b24bfc0f5c0e80c23b84d109",
+          "size": 362
+        }
+      ],
+      "row_count": 2,
+      "last_updated": "2026.12.09"
+    },
+    "aws-s3": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-s3.db.zst",
+      "baseline_sha256": "21ebfa68c1fbb656a7c83d695911d780fe9ca2d1c4c3281d76b2a278256f6fb5",
+      "baseline_size": 19920,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-s3-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "cfb4bfde3edce0011ed69fbf04092c65bd6cbeac557b3b123d32bdfe5d155120",
+          "size": 362
+        }
+      ],
+      "row_count": 170,
+      "last_updated": "2026.12.09"
+    },
+    "aws-sns": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-sns.db.zst",
+      "baseline_sha256": "7bc211cb33b2bbae4dfd961c105878f4a4332f9e22ac1fb7313153a79e9e417c",
+      "baseline_size": 4707,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-sns-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "5e5e64c4e4b5bf1647dad606f1e150897285f4aab4192ea21ea4712a56a8cd14",
+          "size": 363
+        }
+      ],
+      "row_count": 34,
+      "last_updated": "2026.12.09"
+    },
+    "aws-sqs": {
+      "baseline_version": "2026.12.07",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.07/aws-sqs.db.zst",
+      "baseline_sha256": "6d93da30027888d3bf7bdbcf29d648428c9b9810ca7a9e1e9e406a39a45743e2",
+      "baseline_size": 8358,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.07",
+          "to": "2026.12.09",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/aws-sqs-2026.12.07-to-2026.12.09.sql.gz",
+          "sha256": "8e28e475a12cced538771aa7dc59183779c9ef2ddd19c370bc1824a94a13c021",
+          "size": 362
+        }
+      ],
+      "row_count": 68,
+      "last_updated": "2026.12.09"
+    },
+    "azure-aks": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-aks.db.zst",
+      "baseline_sha256": "66f7bbf360db013cd4998e60d933a219de12a913f949133834ff701fadfa95ba",
+      "baseline_size": 18245,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 205,
+      "last_updated": "2026.12.09"
+    },
+    "azure-apim": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-apim.db.zst",
+      "baseline_sha256": "f44096a1c729e698be9ed8b05bf114e2dc06d82878bceb4c5cb1f1d30a6004e7",
+      "baseline_size": 18654,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 388,
+      "last_updated": "2026.12.09"
+    },
+    "azure-appservice": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-appservice.db.zst",
+      "baseline_sha256": "e93305173ec7c0c3461759aa280cc668a1e0dc48e30dda536b00f89aac219824",
+      "baseline_size": 90441,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 2414,
+      "last_updated": "2026.12.09"
+    },
+    "azure-blob": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-blob.db.zst",
+      "baseline_sha256": "ef4a68adda7cb456e0c8ce63e804639302726659dbe64fcabf3d68ff87ad5188",
+      "baseline_size": 26438,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 157,
+      "last_updated": "2026.12.09"
+    },
+    "azure-cosmosdb": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-cosmosdb.db.zst",
+      "baseline_sha256": "9d7ffd4bb6f7963eeaeaca3576a546fa74a0e820674837766d8a92265ec4727b",
+      "baseline_size": 14412,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 214,
+      "last_updated": "2026.12.09"
+    },
+    "azure-disks": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-disks.db.zst",
+      "baseline_sha256": "e3420bd73d68ca8d39c169ead883c824e42dc90db6a8f971b6d5423a1cfcbc34",
+      "baseline_size": 343609,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 6003,
+      "last_updated": "2026.12.09"
+    },
+    "azure-event-hubs": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-event-hubs.db.zst",
+      "baseline_sha256": "aafdc0563a9ca3b988ee717a8152bccc27e0e5474a06f8341f2f2fc7eea48241",
+      "baseline_size": 10694,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 112,
+      "last_updated": "2026.12.09"
+    },
+    "azure-front-door": {
+      "baseline_version": "2026.09.15",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.09.15/azure-front-door.db.zst",
+      "baseline_sha256": "2287d67d009845c32a0c73c147dcac3fdf4d6b8e7f047c691ffe766bb5065334",
+      "baseline_size": 5833,
+      "head_version": "2026.09.15",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 34,
+      "last_updated": "2026.09.15"
+    },
+    "azure-functions": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-functions.db.zst",
+      "baseline_sha256": "35a63a9a5bcb3f69552399558463dfd69880d5232db82c7cfcd68098da6be2ee",
+      "baseline_size": 7079,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 48,
+      "last_updated": "2026.12.09"
+    },
+    "azure-mariadb": {
+      "baseline_version": "2026.09.15",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.09.15/azure-mariadb.db.zst",
+      "baseline_sha256": "2f6023df61825d2d607bd84e23ab63b873916c65b77d151a76a954c51afbd77f",
+      "baseline_size": 22557,
+      "head_version": "2026.09.15",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 272,
+      "last_updated": "2026.09.15"
+    },
+    "azure-mysql": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-mysql.db.zst",
+      "baseline_sha256": "24ecfe36eef177095d8de371b0626a33a870a11173e53aed34b4a5fede26226a",
+      "baseline_size": 139852,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 2011,
+      "last_updated": "2026.12.09"
+    },
+    "azure-postgres": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-postgres.db.zst",
+      "baseline_sha256": "d4fafdeb2c8ed3c3332b52a6d6ed633f2e4e930ec112c3c20e40ccd23df952e5",
+      "baseline_size": 278958,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 4142,
+      "last_updated": "2026.12.09"
+    },
+    "azure-redis": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-redis.db.zst",
+      "baseline_sha256": "3b4094ed8a1f3e6fa305d6618bda814c81e9fdf84b5d1709ab5df4ef578de4c0",
+      "baseline_size": 75288,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 1702,
+      "last_updated": "2026.12.09"
+    },
+    "azure-service-bus-queues": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-service-bus-queues.db.zst",
+      "baseline_sha256": "51af62eaa7af91ac081c8e8d63fe4cec2b3b6be39dc8217693ff5c15b66bea11",
+      "baseline_size": 11875,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 111,
+      "last_updated": "2026.12.09"
+    },
+    "azure-service-bus-topics": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-service-bus-topics.db.zst",
+      "baseline_sha256": "3231b0548a1b2612300ccc64f07212fe2c737f515468cf795a1a1e237b0059f8",
+      "baseline_size": 12000,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 111,
+      "last_updated": "2026.12.09"
+    },
+    "azure-sql": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-sql.db.zst",
+      "baseline_sha256": "4093f786996ea6691db4019662ececc1aa7409e96f6055915e12dcc680f6d691",
+      "baseline_size": 116646,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 1782,
+      "last_updated": "2026.12.09"
+    },
+    "azure-vm": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/azure-vm.db.zst",
+      "baseline_sha256": "8c29ddbd825182764c21845266639c9b583b38320194ffba6ef9ca0c65ae8a32",
+      "baseline_size": 34329150,
+      "head_version": "2026.12.09",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 271553,
+      "last_updated": "2026.12.09"
+    },
+    "gcp-bigquery": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-bigquery.db.zst",
+      "baseline_sha256": "d093dab1d407ae7c912ae57f5bd8f542081401fd5d1b97527cd97f04c893e338",
+      "baseline_size": 13520,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-bigquery-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "91ceb804efc18ce8e56e0326a5a8907409e3e62622a8ddb31ca158c5b6b4ec23",
+          "size": 379
+        }
+      ],
+      "row_count": 132,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-cloud-cdn": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-cloud-cdn.db.zst",
+      "baseline_sha256": "43eb626d5813cea2977c9ebeed9e59ac57263b628a59bfb37ee2514d279b80de",
+      "baseline_size": 3071,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-cloud-cdn-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "f7b9a695b5324e3e2636c1d4032a8050c51089b2aa5f2867ab80f2e06ac8a33f",
+          "size": 370
+        }
+      ],
+      "row_count": 8,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-cloud-dns": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-cloud-dns.db.zst",
+      "baseline_sha256": "8e1e40b64571f8cbe487d96f2ad7fe7df8d47909d61dd10cba1ac37c3eb787fd",
+      "baseline_size": 1954,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-cloud-dns-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "cfbf23044d28d16b531b40a057755d94c0c9f32a9a57437e9cb02031ba425429",
+          "size": 367
+        }
+      ],
+      "row_count": 1,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-cloud-sql": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-cloud-sql.db.zst",
+      "baseline_sha256": "9ff62a2da3ae507221a7d58d14653d621e486cb71e54e0d6839e70953e82b543",
+      "baseline_size": 217521,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-cloud-sql-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "d8b3a12f831b767760636bdf2d327560a27ae030edd0010c51ca897d441af32a",
+          "size": 392
+        }
+      ],
+      "row_count": 3810,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-firestore": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-firestore.db.zst",
+      "baseline_sha256": "f20eeb942d72ca9b3e9910d729b0082b434b252ebc4736078b4488cb20e54147",
+      "baseline_size": 2127,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-firestore-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "39d8eb9b686346548c1bf3d6c3e1961e3226f53db0a1a48995af41da6c74b564",
+          "size": 376
+        }
+      ],
+      "row_count": 2,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-functions": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-functions.db.zst",
+      "baseline_sha256": "c88abe5c49335e18f908ff533414c4a27348eef404494a70448157f13c12b7e9",
+      "baseline_size": 5283,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-functions-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "bf45a07e424b00862b4af7ea176d9505335cda2fa5575b790c2d835f248931aa",
+          "size": 371
+        }
+      ],
+      "row_count": 40,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-gce": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-gce.db.zst",
+      "baseline_sha256": "545a0fd9b060dd99c399811919a2d37317ed4f1c7f1c2a116f7a5e602e9b2ed7",
+      "baseline_size": 39079,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-gce-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "80c9a0aaccf78601ab341e52d41718d319a24531989b441cdff50888a3c6b8ce",
+          "size": 371
+        }
+      ],
+      "row_count": 577,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-gcs": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-gcs.db.zst",
+      "baseline_sha256": "2a31506445501f5b2fae5c68955bdd2e8ab5e7fd95883107edc041ebd1bb22e7",
+      "baseline_size": 17397,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-gcs-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "e44f39c3522cf43a2d57d67fcedb1805ceb4242c642b81ecc7ca0341140c5d76",
+          "size": 363
+        }
+      ],
+      "row_count": 170,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-gke": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-gke.db.zst",
+      "baseline_sha256": "08304dcb39b14876a45ea8ba2a964e6c0ef41cd85b0db315dadab738e34486be",
+      "baseline_size": 9433,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-gke-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "0b4e61b3c4b8e3db3c293a9480115e716f11f3cfec4778a487a501ee8a406936",
+          "size": 392
+        }
+      ],
+      "row_count": 88,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-memorystore": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-memorystore.db.zst",
+      "baseline_sha256": "4cc637276d31421c134b3c2a97729c007e26745781c8ce599cea70df10222cc9",
+      "baseline_size": 42908,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-memorystore-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "f34423d25ccdcbba5e389a8eb5b8bbfdea6a57313909df5f92cafe1f34513365",
+          "size": 386
+        }
+      ],
+      "row_count": 688,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-pubsub-queues": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-pubsub-queues.db.zst",
+      "baseline_sha256": "9346b04dde4b495abd910836939f26d0b8f3c3274b44c420944795fbf5a61649",
+      "baseline_size": 1807,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-pubsub-queues-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "e8c0f2165622fe3ba98b90259149c5388ccba22c7e39282685e9e47f312cf524",
+          "size": 379
+        }
+      ],
+      "row_count": 1,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-pubsub-topics": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-pubsub-topics.db.zst",
+      "baseline_sha256": "84739c5af9e2a05bcc7532418784139384df6c34e9f10880fba2806f801c62e9",
+      "baseline_size": 1804,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-pubsub-topics-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "701f917bce7b6b53598172a4bf3f746b639d2b1944521cfb25b1f1a7436fa125",
+          "size": 378
+        }
+      ],
+      "row_count": 1,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-run": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-run.db.zst",
+      "baseline_sha256": "185113d830c9099ca56f475721e44c6e64abb439d0d88b6effd3bb5f91ae7d19",
+      "baseline_size": 5607,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-run-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "70c0ce70b7bb54da4fe30e68e58b83bcb3ba5b7124d4f9ee550cf1c852fc21ba",
+          "size": 366
+        }
+      ],
+      "row_count": 43,
+      "last_updated": "2026.12.10"
+    },
+    "gcp-spanner": {
+      "baseline_version": "2026.12.09",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.09/gcp-spanner.db.zst",
+      "baseline_sha256": "0c279300fdae123a896f81555568d7ba294ad4668fd21456af8eb19a0b42e257",
+      "baseline_size": 24511,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [
+        {
+          "from": "2026.12.09",
+          "to": "2026.12.10",
+          "url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/gcp-spanner-2026.12.09-to-2026.12.10.sql.gz",
+          "sha256": "f5b3378f0bd075f58e1ce1ec1fa5d010f7e34b55881679cea29ca52a32479a25",
+          "size": 404
+        }
+      ],
+      "row_count": 301,
+      "last_updated": "2026.12.10"
+    },
+    "openrouter": {
+      "baseline_version": "2026.12.10",
+      "baseline_url": "https://github.com/sofq/sku/releases/download/data-2026.12.10/openrouter.db.zst",
+      "baseline_sha256": "8befcf01882e27ca6ebdcb9f3b60ec31036d4ce4c6957425b91673494b973dff",
+      "baseline_size": 182022,
+      "head_version": "2026.12.10",
+      "min_binary_version": "1.0.0",
+      "shard_schema_version": 1,
+      "deltas": [],
+      "row_count": 1739,
+      "last_updated": "2026.12.10"
+    }
+  }
+}
